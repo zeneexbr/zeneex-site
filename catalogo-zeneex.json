@@ -1256,8 +1256,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 5149.0,
-       "inst": 494.99,
+       "cash": 6279.99,
+       "inst": 604.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1278,8 +1278,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 6399.99,
-         "inst": 614.99,
+         "cash": 6279.99,
+         "inst": 604.99,
          "was": null,
          "bw": false
         }
@@ -1287,8 +1287,8 @@
       },
       {
        "label": "256GB",
-       "cash": 6149,
-       "inst": 594.99,
+       "cash": 5999.99,
+       "inst": 577.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1309,9 +1309,9 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 6119,
-         "inst": 589.99,
-         "esgotado": true
+         "cash": 5999.99,
+         "inst": 577.99,
+         "esgotado": false
         }
        ]
       }
@@ -1336,8 +1336,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 4699.99,
-       "inst": 454.99,
+       "cash": 5029.99,
+       "inst": 484.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1358,8 +1358,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5149.99,
-         "inst": 494.99,
+         "cash": 5029.99,
+         "inst": 484.99,
          "was": null,
          "bw": false
         }
@@ -1540,7 +1540,8 @@
        "Bot\u00e3o de A\u00e7\u00e3o"
       ],
       "idealFor": "A porta de entrada da fam\u00edlia 16 para quem prioriza gera\u00e7\u00e3o e desempenho acima dos extras."
-     }
+     },
+     "esgotado": true
     }
    ]
   },
@@ -1555,8 +1556,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 4199.99,
-       "inst": 404.99,
+       "cash": 4399.99,
+       "inst": 424.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1577,8 +1578,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4599.99,
-         "inst": 444.99,
+         "cash": 4399.99,
+         "inst": 424.99,
          "was": null,
          "bw": false
         }
