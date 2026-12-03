@@ -1,7 +1,7 @@
 {
  "_meta": {
   "fonte": "Fonte \u00fanica compartilhada entre o site (Plataforma) e o Cat\u00e1logo PDF \u2014 ver Nota de Sincroniza\u00e7\u00e3o na skill de Cat\u00e1logo",
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-03",
   "instrucao": "Ao editar pre\u00e7o/produto, atualizar este arquivo e depois refletir a mesma mudan\u00e7a no CATA_LOGO_ZENEEX.pdf na mesma sess\u00e3o de trabalho.",
   "whatsapp": "5591984195397",
   "agenda_precos": "Cada varia\u00e7\u00e3o pode ter \"agenda\": lista de {a_partir (ISO com -03:00), cash, inst}. O site aplica sozinho o \u00faltimo item cujo a_partir j\u00e1 passou. Em 09/11/2026 00:00 (Bras\u00edlia): \u00e0 vista \u2212R$ 30,00 em todos; 12x recalculado pela f\u00f3rmula do site (taxa 13,39%)."
@@ -185,8 +185,8 @@
       },
       {
        "label": "1TB",
-       "cash": 13499.99,
-       "inst": 1299.99,
+       "cash": 13999.99,
+       "inst": 1347.99,
        "bw": true,
        "agenda": [
         {
@@ -208,8 +208,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 13499.99,
-         "inst": 1299.99,
+         "cash": 13999.99,
+         "inst": 1347.99,
          "was": null,
          "bw": true
         }
@@ -333,7 +333,7 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 7699.99,
+       "cash": 7679.99,
        "inst": 739.99,
        "bw": true,
        "agenda": [
@@ -356,7 +356,7 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 7699.99,
+         "cash": 7679.99,
          "inst": 739.99,
          "was": null,
          "bw": true
@@ -365,8 +365,8 @@
       },
       {
        "label": "512GB",
-       "cash": 9179.99,
-       "inst": 884.99,
+       "cash": 8999.99,
+       "inst": 864.99,
        "bw": true,
        "agenda": [
         {
@@ -388,8 +388,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 9179.99,
-         "inst": 884.99,
+         "cash": 8999.99,
+         "inst": 864.99,
          "was": null,
          "bw": true
         }
@@ -397,8 +397,8 @@
       },
       {
        "label": "1TB",
-       "cash": 11149.99,
-       "inst": 1074.99,
+       "cash": 11119.99,
+       "inst": 1069.99,
        "bw": true,
        "agenda": [
         {
@@ -420,8 +420,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 11149.99,
-         "inst": 1074.99,
+         "cash": 11119.99,
+         "inst": 1069.99,
          "was": null,
          "bw": true
         }
@@ -524,8 +524,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 7249.99,
-       "inst": 697.99,
+       "cash": 7179.99,
+       "inst": 689.99,
        "bw": true,
        "agenda": [
         {
@@ -547,8 +547,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 7249.99,
-         "inst": 697.99,
+         "cash": 7179.99,
+         "inst": 689.99,
          "was": null,
          "bw": true
         }
@@ -556,8 +556,8 @@
       },
       {
        "label": "512GB",
-       "cash": 8999.99,
-       "inst": 864.99,
+       "cash": 8899.99,
+       "inst": 857.99,
        "bw": true,
        "agenda": [
         {
@@ -579,8 +579,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 8999.99,
-         "inst": 864.99,
+         "cash": 8899.99,
+         "inst": 857.99,
          "was": null,
          "bw": true
         }
@@ -588,8 +588,8 @@
       },
       {
        "label": "1TB",
-       "cash": 10199.99,
-       "inst": 984.99,
+       "cash": 10119.99,
+       "inst": 974.99,
        "bw": true,
        "agenda": [
         {
@@ -611,8 +611,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 10199.99,
-         "inst": 984.99,
+         "cash": 10119.99,
+         "inst": 974.99,
          "was": null,
          "bw": true
         }
@@ -715,8 +715,8 @@
       },
       {
        "label": "512GB",
-       "cash": 6319.99,
-       "inst": 609.99,
+       "cash": 6279.99,
+       "inst": 604.99,
        "hidden": true,
        "agenda": [
         {
@@ -733,8 +733,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 6319.99,
-         "inst": 609.99,
+         "cash": 6279.99,
+         "inst": 604.99,
          "was": null,
          "bw": true,
          "hidden": false
@@ -837,8 +837,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 5899.99,
-       "inst": 567.99,
+       "cash": 5819.99,
+       "inst": 559.99,
        "bw": true,
        "agenda": [
         {
@@ -860,8 +860,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5899.99,
-         "inst": 567.99,
+         "cash": 5819.99,
+         "inst": 559.99,
          "was": null,
          "bw": true
         }
@@ -964,7 +964,7 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 4819.99,
+       "cash": 4799.99,
        "inst": 464.99,
        "bw": true,
        "agenda": [
@@ -987,7 +987,7 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4819.99,
+         "cash": 4799.99,
          "inst": 464.99,
          "was": null,
          "bw": true
