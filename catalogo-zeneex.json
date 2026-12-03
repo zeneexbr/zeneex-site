@@ -448,8 +448,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 7199.99,
-       "inst": 694.99,
+       "cash": 7079.99,
+       "inst": 684.99,
        "bw": true,
        "agenda": [
         {
@@ -471,8 +471,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 7199.99,
-         "inst": 694.99,
+         "cash": 7079.99,
+         "inst": 684.99,
          "was": null,
          "bw": true
         }
@@ -480,8 +480,8 @@
       },
       {
        "label": "512GB",
-       "cash": 7949.99,
-       "inst": 764.99,
+       "cash": 7899.99,
+       "inst": 759.99,
        "bw": true,
        "agenda": [
         {
@@ -503,8 +503,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 7949.99,
-         "inst": 764.99,
+         "cash": 7899.99,
+         "inst": 759.99,
          "was": null,
          "bw": true
         }
@@ -639,8 +639,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 6449.99,
-       "inst": 619.99,
+       "cash": 6749.99,
+       "inst": 649.99,
        "bw": true,
        "agenda": [
         {
@@ -662,8 +662,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 6449.99,
-         "inst": 619.99,
+         "cash": 6749.99,
+         "inst": 649.99,
          "was": null,
          "bw": true
         }
@@ -763,8 +763,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 5399.99,
-       "inst": 519.99,
+       "cash": 5249.99,
+       "inst": 504.99,
        "bw": true,
        "agenda": [
         {
@@ -786,8 +786,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5399.99,
-         "inst": 519.99,
+         "cash": 5249.99,
+         "inst": 504.99,
          "was": null,
          "bw": true
         }
@@ -795,8 +795,8 @@
       },
       {
        "label": "512GB",
-       "cash": 5849.99,
-       "inst": 564.99,
+       "cash": 5649.99,
+       "inst": 544.99,
        "hidden": true,
        "agenda": [
         {
@@ -813,12 +813,12 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5849.99,
-         "inst": 564.99,
+         "cash": 5649.99,
+         "inst": 544.99,
          "was": null,
          "bw": true,
          "hidden": false,
-         "esgotado": true
+         "esgotado": false
         }
        ],
        "bw": true
@@ -920,8 +920,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 5279.99,
-       "inst": 509.99,
+       "cash": 5119.99,
+       "inst": 494.99,
        "bw": true,
        "agenda": [
         {
@@ -943,8 +943,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5279.99,
-         "inst": 509.99,
+         "cash": 5119.99,
+         "inst": 494.99,
          "was": null,
          "bw": true
         }
@@ -1046,8 +1046,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 4119.99,
-       "inst": 397.99,
+       "cash": 3999.99,
+       "inst": 384.99,
        "hidden": true,
        "agenda": [
         {
@@ -1064,8 +1064,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4119.99,
-         "inst": 397.99,
+         "cash": 3999.99,
+         "inst": 384.99,
          "was": null,
          "bw": true,
          "hidden": false
@@ -1094,8 +1094,8 @@
      "variations": [
       {
        "label": "256GB",
-       "cash": 4999.99,
-       "inst": 484.99,
+       "cash": 4899.99,
+       "inst": 474.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1116,8 +1116,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4999.99,
-         "inst": 484.99,
+         "cash": 4899.99,
+         "inst": 474.99,
          "was": null,
          "bw": false
         }
@@ -1125,8 +1125,8 @@
       },
       {
        "label": "512GB",
-       "cash": 5599.99,
-       "inst": 539.99,
+       "cash": 5349.99,
+       "inst": 514.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1147,8 +1147,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5599.99,
-         "inst": 539.99,
+         "cash": 5349.99,
+         "inst": 514.99,
          "esgotado": false
         }
        ]
@@ -1175,8 +1175,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 4499.99,
-       "inst": 434.99,
+       "cash": 4419.99,
+       "inst": 424.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1197,8 +1197,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4499.99,
-         "inst": 434.99,
+         "cash": 4419.99,
+         "inst": 424.99,
          "was": null,
          "bw": false
         }
@@ -1206,8 +1206,8 @@
       },
       {
        "label": "256GB",
-       "cash": 4779.99,
-       "inst": 459.99,
+       "cash": 4599.99,
+       "inst": 444.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1228,8 +1228,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4779.99,
-         "inst": 459.99,
+         "cash": 4599.99,
+         "inst": 444.99,
          "was": null,
          "bw": false
         }
@@ -1257,8 +1257,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 6279.99,
-       "inst": 604.99,
+       "cash": 5749.99,
+       "inst": 554.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1279,8 +1279,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 6279.99,
-         "inst": 604.99,
+         "cash": 5749.99,
+         "inst": 554.99,
          "was": null,
          "bw": false
         }
@@ -1288,8 +1288,8 @@
       },
       {
        "label": "256GB",
-       "cash": 5999.99,
-       "inst": 577.99,
+       "cash": 6119.99,
+       "inst": 589.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1310,11 +1310,12 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5999.99,
-         "inst": 577.99,
-         "esgotado": false
+         "cash": 6119.99,
+         "inst": 589.99,
+         "esgotado": true
         }
-       ]
+       ],
+       "esgotado": true
       }
      ],
      "image": "images/iphone16-plus.jpg",
@@ -1337,8 +1338,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 5029.99,
-       "inst": 484.99,
+       "cash": 4929.99,
+       "inst": 474.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1359,8 +1360,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 5029.99,
-         "inst": 484.99,
+         "cash": 4929.99,
+         "inst": 474.99,
          "was": null,
          "bw": false
         }
@@ -1387,8 +1388,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 3879.99,
-       "inst": 374.99,
+       "cash": 3799.99,
+       "inst": 364.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1409,8 +1410,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 3879.99,
-         "inst": 374.99,
+         "cash": 3799.99,
+         "inst": 364.99,
          "was": null,
          "bw": false
         }
@@ -1418,8 +1419,8 @@
       },
       {
        "label": "256GB",
-       "cash": 4219.99,
-       "inst": 407.99,
+       "cash": 4149.99,
+       "inst": 399.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1440,8 +1441,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4219.99,
-         "inst": 407.99,
+         "cash": 4149.99,
+         "inst": 399.99,
          "was": null,
          "bw": false
         }
@@ -1468,8 +1469,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 3899,
-       "inst": 374.99,
+       "cash": 3999.99,
+       "inst": 384.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1490,8 +1491,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4199.99,
-         "inst": 404.99,
+         "cash": 3999.99,
+         "inst": 384.99,
          "was": null,
          "bw": false
         }
@@ -1499,8 +1500,8 @@
       },
       {
        "label": "256GB",
-       "cash": 4219,
-       "inst": 404.99,
+       "cash": 4219.99,
+       "inst": 407.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1521,8 +1522,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4279.99,
-         "inst": 414.99,
+         "cash": 4219.99,
+         "inst": 407.99,
          "was": null,
          "bw": false
         }
@@ -1541,8 +1542,7 @@
        "Bot\u00e3o de A\u00e7\u00e3o"
       ],
       "idealFor": "A porta de entrada da fam\u00edlia 16 para quem prioriza gera\u00e7\u00e3o e desempenho acima dos extras."
-     },
-     "esgotado": true
+     }
     }
    ]
   },
@@ -1557,8 +1557,8 @@
      "variations": [
       {
        "label": "128GB",
-       "cash": 4399.99,
-       "inst": 424.99,
+       "cash": 4299.99,
+       "inst": 414.99,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
@@ -1579,8 +1579,8 @@
         },
         {
          "a_partir": "2026-11-30T00:00:00-03:00",
-         "cash": 4399.99,
-         "inst": 424.99,
+         "cash": 4299.99,
+         "inst": 414.99,
          "was": null,
          "bw": false
         }
