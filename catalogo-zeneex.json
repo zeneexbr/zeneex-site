@@ -5989,14 +5989,14 @@
       {
        "label": "Padr\u00e3o",
        "was": 3999.99,
-       "cash": 3289.99,
-       "inst": 317.99,
+       "cash": 3449.99,
+       "inst": 334.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 3259.99,
-         "inst": 314.99
+         "cash": 3449.99,
+         "inst": 334.99
         }
        ]
       }
@@ -6024,14 +6024,14 @@
       {
        "label": "Padr\u00e3o",
        "was": 3379.99,
-       "cash": 2879.99,
-       "inst": 277.99,
+       "cash": 2959.99,
+       "inst": 284.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 2849.99,
-         "inst": 274.99
+         "cash": 2959.99,
+         "inst": 284.99
         }
        ]
       }
@@ -6064,15 +6064,15 @@
      "variations": [
       {
        "label": "Padr\u00e3o",
-       "cash": 2499.99,
-       "inst": 239.99,
+       "cash": 2449.99,
+       "inst": 234.99,
        "was": 2879.0,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 2469.99,
-         "inst": 237.99
+         "cash": 2449.99,
+         "inst": 234.99
         }
        ]
       }
@@ -6108,7 +6108,7 @@
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 549.99,
+         "cash": 579.99,
          "inst": 54.99
         }
        ]
@@ -6170,7 +6170,7 @@
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 2089.99,
+         "cash": 2119.99,
          "inst": 204.99
         }
        ]
@@ -6207,15 +6207,15 @@
      "variations": [
       {
        "label": "Obsidian",
-       "cash": 1989.99,
-       "inst": 194.99,
+       "cash": 2279.99,
+       "inst": 219.99,
        "was": 2679.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 1959.99,
-         "inst": 189.99
+         "cash": 2279.99,
+         "inst": 219.99
         }
        ]
       }
@@ -6248,15 +6248,15 @@
      "variations": [
       {
        "label": "Padr\u00e3o",
-       "cash": 1689.99,
-       "inst": 164.99,
+       "cash": 1749.99,
+       "inst": 169.99,
        "was": 2399.0,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 1659.99,
-         "inst": 159.99
+         "cash": 1749.99,
+         "inst": 169.99
         }
        ]
       }
@@ -6295,15 +6295,15 @@
      "variations": [
       {
        "label": "Padr\u00e3o",
-       "cash": 1259.99,
+       "cash": 1279.99,
        "inst": 124.99,
        "was": 1679.0,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 1229.99,
-         "inst": 119.99
+         "cash": 1279.99,
+         "inst": 124.99
         }
        ]
       }
@@ -6338,15 +6338,15 @@
      "variations": [
       {
        "label": "Fotocrom\u00e1tico",
-       "cash": 3369.99,
-       "inst": 324.99,
+       "cash": 3429.99,
+       "inst": 329.99,
        "was": 3799.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 3339.99,
-         "inst": 324.99
+         "cash": 3429.99,
+         "inst": 329.99
         }
        ]
       }
@@ -6387,9 +6387,11 @@
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
          "cash": 2369.99,
-         "inst": 229.99
+         "inst": 229.99,
+         "esgotado": true
         }
-       ]
+       ],
+       "esgotado": true
       },
       {
        "label": "Adventurer",
@@ -6401,9 +6403,11 @@
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
          "cash": 2529.99,
-         "inst": 244.99
+         "inst": 244.99,
+         "esgotado": true
         }
-       ]
+       ],
+       "esgotado": true
       }
      ],
      "image": "images/oculos-meta-ia.jpg",
@@ -6440,28 +6444,28 @@
       {
        "label": "Speaker + Microfone",
        "was": 649.0,
-       "cash": 349.99,
-       "inst": 34.99,
+       "cash": 379.99,
+       "inst": 37.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 319.99,
-         "inst": 29.99
+         "cash": 379.99,
+         "inst": 37.99
         }
        ]
       },
       {
        "label": "C\u00e2mera + V\u00eddeo",
        "was": 749.99,
-       "cash": 589.99,
+       "cash": 599.99,
        "inst": 57.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 559.99,
-         "inst": 54.99
+         "cash": 599.99,
+         "inst": 57.99
         }
        ]
       }
