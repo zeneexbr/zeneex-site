@@ -758,6 +758,7 @@
     white-space:nowrap;
   }
   .card.is-esgotado .price-install{ color:var(--ink-soft); }
+  .price-out{ text-decoration:line-through; text-decoration-thickness:2px; text-decoration-color:#8A8F8C; color:#9BA09D !important; opacity:.7; }
 
   .sim-toggle{
     display:inline-block;
@@ -1449,6 +1450,7 @@ function buildCard(item, ci, ii){
     const vLabel = (item.variations.length > 1 || isRealLabel(v.label)) ? v.label : "";
     const vEsg = !!(item.esgotado || v.esgotado);
     cta.classList.toggle("esgotado-cta", vEsg);
+    priceCash.classList.toggle("price-out", vEsg); priceInstall.classList.toggle("price-out", vEsg);
     const ctaLab = cta.querySelector(".cta-label");
     if (ctaLab) ctaLab.textContent = vEsg ? "Avise-me quando chegar" : "Solicitar orçamento no WhatsApp";
     cta.href = vEsg
