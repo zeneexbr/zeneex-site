@@ -650,7 +650,7 @@
   }
   .badge.novo{background:var(--petroleo-soft); color:var(--petroleo);}
   .badge.seminovo{background:var(--gold-soft); color:var(--gold);}
-  .badge.oferta{background:#F2650D; color:#000; font-weight:700;}
+  .badge.oferta{background:linear-gradient(135deg,#E8C26A,#B98A2B); color:#2B1D00; font-weight:700;}
 
   .bw-bar{background:#0A0A0A; color:#fff; text-align:center; padding:9px 14px; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; line-height:1.35;}
   .bw-bar b{color:#F2312B; font-weight:700;}
@@ -1052,7 +1052,7 @@ function bwDesconto(v){
 // Rótulo do selo de oferta para uma variação (null = sem selo)
 function ofertaLabel(v){
   if (BW_NOW) return BW_NOW.selo;
-  return v.was ? "TECH SALE" : null;
+  return v.was ? "OFERTA EXCLUSIVA" : null;
 }
 (function(){
   if (!BW_NOW) return;
