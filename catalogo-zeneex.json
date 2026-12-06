@@ -1,7 +1,7 @@
 {
  "_meta": {
   "fonte": "Fonte \u00fanica compartilhada entre o site (Plataforma) e o Cat\u00e1logo PDF \u2014 ver Nota de Sincroniza\u00e7\u00e3o na skill de Cat\u00e1logo",
-  "atualizado_em": "2026-12-05",
+  "atualizado_em": "2026-12-06",
   "instrucao": "Ao editar pre\u00e7o/produto, atualizar este arquivo e depois refletir a mesma mudan\u00e7a no CATA_LOGO_ZENEEX.pdf na mesma sess\u00e3o de trabalho.",
   "whatsapp": "5591984195397",
   "agenda_precos": "Cada varia\u00e7\u00e3o pode ter \"agenda\": lista de {a_partir (ISO com -03:00), cash, inst}. O site aplica sozinho o \u00faltimo item cujo a_partir j\u00e1 passou. Em 09/11/2026 00:00 (Bras\u00edlia): \u00e0 vista \u2212R$ 30,00 em todos; 12x recalculado pela f\u00f3rmula do site (taxa 13,39%)."
@@ -2832,19 +2832,43 @@
    "supergroup": "Apple Store",
    "items": [
     {
+     "name": "Apple Watch Ultra 4 5G",
+     "variations": [
+      {
+       "label": "49mm",
+       "cash": 5799.99,
+       "inst": 559.99
+      }
+     ],
+     "image": "images/watch-ultra.jpg",
+     "description": {
+      "hook": "O Apple Watch para quem quer ir al\u00e9m.",
+      "intro": "O Ultra 4 \u00e9 a proposta mais robusta da linha Apple Watch, unindo conectividade celular, recursos para atividades f\u00edsicas e constru\u00e7\u00e3o preparada para rotinas intensas.",
+      "highlights": [
+       "Caixa de 49mm",
+       "Conectividade celular",
+       "GPS",
+       "Recursos avan\u00e7ados para atividades f\u00edsicas",
+       "Monitoramento de sa\u00fade e bem-estar",
+       "Constru\u00e7\u00e3o robusta"
+      ],
+      "idealFor": "Esporte, aventura, treinos e usu\u00e1rios que querem o Apple Watch mais completo da linha."
+     }
+    },
+    {
      "name": "Apple Watch Ultra 3 5G",
      "variations": [
       {
        "label": "49mm",
-       "cash": 4749.99,
-       "inst": 457.99,
+       "cash": 4919.99,
+       "inst": 474.99,
        "was": 5179.0,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 4719.99,
-         "inst": 454.99
+         "cash": 4919.99,
+         "inst": 474.99
         }
        ]
       }
@@ -2867,6 +2891,41 @@
    ]
   },
   {
+   "category": "Apple Watch S\u00e9rie 12",
+   "group": "Apple Watch",
+   "supergroup": "Apple Store",
+   "items": [
+    {
+     "name": "Apple Watch S\u00e9rie 12",
+     "variations": [
+      {
+       "label": "42mm",
+       "cash": 3119.99,
+       "inst": 299.99
+      },
+      {
+       "label": "46mm",
+       "cash": 3699.99,
+       "inst": 357.99
+      }
+     ],
+     "image": "images/watch-regular.jpg",
+     "description": {
+      "hook": "Seu dia, sua sa\u00fade e suas notifica\u00e7\u00f5es direto no pulso.",
+      "intro": "O Apple Watch S\u00e9rie 12 combina acompanhamento da rotina, exerc\u00edcios, comunica\u00e7\u00e3o e recursos de sa\u00fade em um dispositivo integrado ao iPhone.",
+      "highlights": [
+       "Caixas de 42mm e 46mm",
+       "Monitoramento de atividades e exerc\u00edcios",
+       "Recursos de sa\u00fade e bem-estar",
+       "Notifica\u00e7\u00f5es",
+       "Integra\u00e7\u00e3o com iPhone"
+      ],
+      "idealFor": "Quem quer um Apple Watch completo e atual para acompanhar trabalho, sa\u00fade e rotina."
+     }
+    }
+   ]
+  },
+  {
    "category": "Apple Watch S\u00e9rie 11",
    "group": "Apple Watch",
    "supergroup": "Apple Store",
@@ -2876,29 +2935,27 @@
      "variations": [
       {
        "label": "42mm",
-       "cash": 2379.99,
-       "inst": 229.99,
-       "was": 2699.0,
+       "cash": 2799.99,
+       "inst": 269.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 2349.99,
-         "inst": 227.99
+         "cash": 2799.99,
+         "inst": 269.99
         }
        ]
       },
       {
        "label": "46mm",
-       "cash": 2579.99,
-       "inst": 249.99,
-       "was": 2899.0,
+       "cash": 2929.99,
+       "inst": 284.99,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 2549.99,
-         "inst": 244.99
+         "cash": 2929.99,
+         "inst": 284.99
         }
        ]
       }
@@ -2929,29 +2986,29 @@
      "variations": [
       {
        "label": "40mm",
-       "cash": 1729.99,
-       "inst": 167.99,
+       "cash": 2119.99,
+       "inst": 204.99,
        "was": 2249.0,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 1699.99,
-         "inst": 164.99
+         "cash": 2119.99,
+         "inst": 204.99
         }
        ]
       },
       {
        "label": "44mm",
-       "cash": 1999.99,
-       "inst": 194.99,
+       "cash": 2299.99,
+       "inst": 224.99,
        "was": 2379.0,
        "bw": true,
        "agenda": [
         {
          "a_partir": "2026-11-09T00:00:00-03:00",
-         "cash": 1969.99,
-         "inst": 189.99
+         "cash": 2299.99,
+         "inst": 224.99
         }
        ]
       }
@@ -3014,7 +3071,8 @@
        "Recursos essenciais do Apple Watch"
       ],
       "idealFor": "Quem procura um Apple Watch acess\u00edvel e prefere uma caixa maior."
-     }
+     },
+     "esgotado": true
     }
    ]
   },
