@@ -1051,8 +1051,9 @@ function bwDesconto(v){
 }
 // Rótulo do selo de oferta para uma variação (null = sem selo)
 function ofertaLabel(v){
+  if (v.esgotado) return null;
   if (BW_NOW) return BW_NOW.selo;
-  return v.was ? "OFERTA EXCLUSIVA" : null;
+  return "OFERTA EXCLUSIVA";
 }
 (function(){
   if (!BW_NOW) return;
